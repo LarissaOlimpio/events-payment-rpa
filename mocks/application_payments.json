@@ -1,0 +1,26 @@
+[
+  {
+    "payment_id": "PAY001",
+    "registration_id": 101,
+    "event_id": 1,
+    "amount": 150.0,
+    "currency": "BRL",
+    "status": "PAID"
+  },
+  {
+    "payment_id": "PAY002",
+    "registration_id": 102,
+    "event_id": 1,
+    "amount": 200.0,
+    "currency": "BRL",
+    "status": "PENDING"
+  },
+  {
+    "payment_id": "PAY003",
+    "registration_id": 103,
+    "event_id": 2,
+    "amount": 100.0,
+    "currency": "BRL",
+    "status": "PAID"
+  }
+]

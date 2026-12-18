@@ -1,0 +1,23 @@
+[
+  {
+    "payment_id": "PAY001",
+    "provider_transaction_id": "TXN001",
+    "amount": 150.0,
+    "currency": "BRL",
+    "status": "APPROVED"
+  },
+  {
+    "payment_id": "PAY002",
+    "provider_transaction_id": "TXN002",
+    "amount": 200.0,
+    "currency": "BRL",
+    "status": "APPROVED"
+  },
+  {
+    "payment_id": "PAY003",
+    "provider_transaction_id": "TXN003",
+    "amount": 80.0,
+    "currency": "BRL",
+    "status": "APPROVED"
+  }
+]
