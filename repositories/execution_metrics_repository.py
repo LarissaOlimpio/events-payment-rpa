@@ -27,10 +27,25 @@ def get_execution_metrics(execution_id):
                     THEN 1 ELSE 0 END
                 ) AS status_mismatch_count,
 
-                SUM(
-                    CASE WHEN r.status = 'NOT_FOUND'
-                    THEN 1 ELSE 0 END
+               SUM(
+                    CASE
+                        WHEN r.status IN (
+                            'NOT_FOUND_IN_PROVIDER',
+                            'NOT_FOUND_IN_APPLICATION'
+                        )
+                        THEN 1
+                        ELSE 0
+                    END
                 ) AS not_found_count,
+                SUM(
+                    CASE WHEN r.status = 'NOT_FOUND_IN_PROVIDER'
+                    THEN 1 ELSE 0 END
+                ) AS not_found_in_provider_count,
+
+                SUM(
+                    CASE WHEN r.status = 'NOT_FOUND_IN_APPLICATION'
+                    THEN 1 ELSE 0 END
+                ) AS not_found_in_application_count,
 
                 ROUND(
                     (julianday(re.finished_at) -

@@ -21,6 +21,11 @@ def display_execution_metrics(execution_id):
     print(f"Amount mismatches: {metrics['amount_mismatch_count']}")
     print(f"Status mismatches: {metrics['status_mismatch_count']}")
     print(f"Not found: {metrics['not_found_count']}")
+    print("Not found in provider:"
+          f"{metrics['not_found_in_provider_count']}")
+    print("Not found in application: "
+        f"{metrics['not_found_in_application_count']}"
+    )
 
     duration = metrics["duration_seconds"]
 
