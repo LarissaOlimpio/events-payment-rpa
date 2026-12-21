@@ -16,7 +16,7 @@
   {
     "payment_id": "PAY003",
     "provider_transaction_id": "TXN003",
-    "amount": 80.0,
+    "amount": 200.0,
     "currency": "BRL",
     "status": "APPROVED"
   }

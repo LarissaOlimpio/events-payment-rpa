@@ -10,7 +10,9 @@ from repositories.robot_execution_repository import (
 )
 
 from services.reconciliation_service import reconcile_payments
-
+from services.execution_metrics_service import (
+    display_execution_metrics,
+)
 
 BASE_DIR = Path(__file__).resolve().parent
 
@@ -54,7 +56,7 @@ def main():
         )
 
         print("\nRobot execution completed successfully!")
-
+        display_execution_metrics(execution_id)
     except Exception as error:
         fail_execution(execution_id, str(error))
 
