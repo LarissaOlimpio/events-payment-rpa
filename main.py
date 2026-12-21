@@ -13,6 +13,7 @@ from services.reconciliation_service import reconcile_payments
 from services.execution_metrics_service import (
     display_execution_metrics,
 )
+from validators.payment_validators import validate_payments
 
 BASE_DIR = Path(__file__).resolve().parent
 
@@ -34,6 +35,9 @@ def main():
 
         application_payments = load_json("application_payments.json")
         provider_payments = load_json("provider_payments.json")
+
+        validate_payments(application_payments, "application")
+        validate_payments(provider_payments, "provider")
 
         results = reconcile_payments(
             application_payments,

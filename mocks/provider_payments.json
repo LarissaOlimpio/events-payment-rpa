@@ -13,6 +13,7 @@
     "currency": "BRL",
     "status": "APPROVED"
   },
+
   {
     "payment_id": "PAY003",
     "provider_transaction_id": "TXN003",
